@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>暗月珍寶櫃：魔法道具目錄（上篇 1-8）</title>
+<style>
+  body {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 2px solid #58a6ff;
+    margin-bottom: 30px;
+    background: linear-gradient(180deg, #161b22 0%, #0d1117 100%);
+    border-radius: 8px;
+  }
+  h1 {
+    color: #a5d6ff;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+  }
+  .subtitle {
+    color: #8b949e;
+    font-size: 0.95em;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-left: 4px solid #79c0ff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+  .item-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #79c0ff;
+    margin: 0;
+  }
+  .price-tag {
+    background-color: #1f2937;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .meta {
+    font-size: 0.85em;
+    color: #8b949e;
+    margin-bottom: 10px;
+  }
+  .desc {
+    font-style: italic;
+    color: #c9d1d9;
+    margin-bottom: 12px;
+    font-size: 0.95em;
+  }
+  .effect {
+    background-color: #0d1117;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 0.95em;
+    border: 1px solid #21262d;
+  }
+  .highlight {
+    color: #a5d6ff;
+    font-weight: bold;
+  }
+  .warning {
+    color: #ff7b72;
+    font-weight: bold;
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    color: #8b949e;
+    font-size: 0.9em;
+    border-top: 1px solid #30363d;
+  }
+  @media (max-width: 600px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>🌙 暗月珍寶櫃：魔法道具目錄（上篇）</h1>
+    <div class="subtitle">絕冬城《月石面具》地下賭場專屬兌換物 ｜ 兌換比例：1 枚秘銀籌碼 = 10 gp</div>
+  </header>
+
+  <div class="grid">
+    
+    <!-- 1 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">1. 命運雙面幣</h2>
+        <span class="price-tag">25 籌碼 (250 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，無需同調，一次性）</div>
+      <div class="desc">一枚非金非銀的暗灰色硬幣，正面刻著滿月，背面刻著日蝕，轉動時會發出風鈴聲。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>當你或 30 呎內可見生物進行攻擊、檢定或豁免並看到結果後，消耗反應彈出硬幣。硬幣化為黑煙消散，該次骰面強制轉變為<span class="highlight">「自然 20」或「自然 1」</span>（拋出前指定）。<br>
+        <span class="warning">【代價】</span>使用後 1 小時內，你的下一次 d20 檢定將自動視為「自然 1」。
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">2. 騙徒的無影袖扣</h2>
+        <span class="price-tag">60 籌碼 (600 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，需同調）</div>
+      <div class="desc">一對鑲嵌微光月長石的秘銀袖扣，邊緣雕刻著細小的鴉羽花紋。</div>
+      <div class="effect">
+        <span class="highlight">【被動】</span>佩戴時，你的<span class="highlight">敏捷（巧手）檢定獲得 +2 加值</span>。<br>
+        <span class="highlight">【袖裡乾坤（每日 1 次）】</span>消耗附贈動作，將一件不超過手掌大小、1 磅重的物品收入微型異次元口袋或取出。物理搜身無法摸出，僅能以《偵測魔法》察覺。
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">3. 月長石半面具</h2>
+        <span class="price-tag">90 籌碼 (900 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，需同調）</div>
+      <div class="desc">仿照本館侍者樣式打造的銀質半面具，黑暗中可散發柔和銀藍微光（附贈動作開關）。</div>
+      <div class="effect">
+        <span class="highlight">【心靈壁壘】</span>對抗<span class="highlight">「魅惑」狀態</span>及魔法讀心、測謊的豁免檢定獲得<span class="highlight">優勢</span>。<br>
+        <span class="highlight">【千面月影（每日 1 次）】</span>消耗一個動作施展《易容術》（持續 1 小時），無需言語與姿勢，輕撫面具邊緣即可發動。
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">4. 「誠實之淚」醒酒器</h2>
+        <span class="price-tag">120 籌碼 (1,200 gp)</span>
+      </div>
+      <div class="meta">奇物（珍稀，無需同調）</div>
+      <div class="desc">雕刻成淚滴形狀的水晶酒瓶，瓶塞由整塊無瑕月長石雕琢而成。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>將任何無毒液體倒入瓶中蓋上瓶塞靜置 1 分鐘，液體會轉化為無色無味的「誠實藥水」（每週限轉化 1 杯）。<br>
+        飲用者需進行 <span class="highlight">DC 14 體質豁免</span>，失敗則在 <span class="highlight">10 分鐘內無法說出刻意謊言</span>（藥效結束前不會察覺自己中招）。
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">5. 暗月賭徒的血契指環</h2>
+        <span class="price-tag">200 籌碼 (2,000 gp)</span>
+      </div>
+      <div class="meta">戒指（珍稀，需同調）</div>
+      <div class="desc">黑曜石與秘銀交織的重型印章戒指，中央嵌著隨心跳閃爍的暗紅寶石。</div>
+      <div class="effect">
+        <span class="highlight">【孤注一擲（每日 1 次）】</span>攻擊擲骰前宣告「全押」並消耗 <span class="highlight">2 顆生命骰</span>（不回血）。若命中，自動視為<span class="highlight">重擊</span>且額外造成等於消耗生命骰點數的暗蝕傷害。<br>
+        <span class="warning">【代價】</span>若未命中，你將承受等量暗蝕傷害，並在下回合開始前陷入「震懾」。
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">6. 永不醉倒的銀酒杯</h2>
+        <span class="price-tag">15 籌碼 (150 gp)</span>
+      </div>
+      <div class="meta">奇物（普通，無需同調）</div>
+      <div class="desc">雕刻著葡萄藤與新月花紋的純銀高腳杯，杯底鑲嵌細小月長石。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>倒入杯中的酒精或非魔法催眠藥劑會瞬間失去致醉與麻痺效果（保留原味）。飲用此杯液體後，接下來 <span class="highlight">1 小時內對抗「中毒」狀態的豁免獲得優勢</span>。
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">7. 無聲步履天鵝絨靴套</h2>
+        <span class="price-tag">20 籌碼 (200 gp)</span>
+      </div>
+      <div class="meta">奇物（普通，無需同調，一次性）</div>
+      <div class="desc">輕如羽毛的午夜藍天鵝絨鞋套，鞋底縫有吸收聲波的銀絲。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>套在靴子或雙腳上，接下來 <span class="highlight">1 小時內</span>腳步完全無聲，且<span class="highlight">敏捷（隱匿）檢定獲得優勢</span>。時間一到便會化為銀色塵埃消散。
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">8. 秘銀記憶封存瓶</h2>
+        <span class="price-tag">35 籌碼 (350 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，無需同調，一次性）</div>
+      <div class="desc">手指粗細的秘銀小瓶，內部漂浮著發光的銀色霧氣，瓶身刻著「切勿搖晃」。</div>
+      <div class="effect">
+        <span class="highlight">【封存】</span>消耗動作觸碰自己或自願生物太陽穴，將過去 24 小時內一段最長 10 分鐘的記憶抽離封入瓶中（該生物在重新吸收前會徹底遺忘）。<br>
+        <span class="highlight">【讀取】</span>拔開瓶塞吸入霧氣，在腦海中親歷這段記憶（隨後瓶子失去魔力）。
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    暗月之匣・珍寶櫃目錄（第 1 ～ 8 號）｜請切換至下篇查看第 9 ～ 15 號高階珍寶
+  </footer>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>暗月珍寶櫃：魔法道具目錄（下篇 9-15）</title>
+<style>
+  body {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 2px solid #bc8cff;
+    margin-bottom: 30px;
+    background: linear-gradient(180deg, #161b22 0%, #0d1117 100%);
+    border-radius: 8px;
+  }
+  h1 {
+    color: #d2a8ff;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+  }
+  .subtitle {
+    color: #8b949e;
+    font-size: 0.95em;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-left: 4px solid #bc8cff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+  .item-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d2a8ff;
+    margin: 0;
+  }
+  .price-tag {
+    background-color: #1f2937;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .meta {
+    font-size: 0.85em;
+    color: #8b949e;
+    margin-bottom: 10px;
+  }
+  .desc {
+    font-style: italic;
+    color: #c9d1d9;
+    margin-bottom: 12px;
+    font-size: 0.95em;
+  }
+  .effect {
+    background-color: #0d1117;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 0.95em;
+    border: 1px solid #21262d;
+  }
+  .highlight {
+    color: #d2a8ff;
+    font-weight: bold;
+  }
+  .warning {
+    color: #ff7b72;
+    font-weight: bold;
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    color: #8b949e;
+    font-size: 0.9em;
+    border-top: 1px solid #30363d;
+  }
+  @media (max-width: 600px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>🔮 暗月珍寶櫃：魔法道具目錄（下篇）</h1>
+    <div class="subtitle">絕冬城《月石面具》地下賭場高階兌換物 ｜ 兌換比例：1 枚秘銀籌碼 = 10 gp</div>
+  </header>
+
+  <div class="grid">
+
+    <!-- 9 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">9. 賭徒的千面骰</h2>
+        <span class="price-tag">45 籌碼 (450 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，需同調）</div>
+      <div class="desc">暗紫色黑曜石雕琢而成的六面骰，上面的點數會像水銀般緩慢流動。</div>
+      <div class="effect">
+        <span class="highlight">【充能】</span>擁有 <span class="highlight">3 發充能</span>，每天黎明恢復 1d3 發。<br>
+        <span class="highlight">【效果】</span>進行屬性檢定（不含攻擊或豁免）並看到 d20 結果後，消耗 1 發充能額外擲 <span class="highlight">1d6</span>。擲出奇數（1,3,5）將點數加到檢定中；擲出偶數（2,4,6）則從檢定中減去該點數。
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">10. 竊語者耳墜</h2>
+        <span class="price-tag">70 籌碼 (700 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，需同調）</div>
+      <div class="desc">垂墜著細長水滴形月長石的銀耳環，戴上後耳畔總能聽見極輕微的風聲。</div>
+      <div class="effect">
+        <span class="highlight">【被動】</span>感知（察覺）檢定（僅限聽覺部分）獲得<span class="highlight">優勢</span>。<br>
+        <span class="highlight">【順風耳（每日 1 次）】</span>消耗一個動作，鎖定 <span class="highlight">120 呎內</span>某個地點或生物。接下來 <span class="highlight">10 分鐘內</span>能清晰聽見該處所有低語（可穿透普通木門與磚牆，無法穿透魔法隔音結界）。
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">11. 幻影華服胸針</h2>
+        <span class="price-tag">85 籌碼 (850 gp)</span>
+      </div>
+      <div class="meta">奇物（非尋常，無需同調）</div>
+      <div class="desc">新月抱星造型的白金胸針，中央嵌著一顆會變換色彩的蛋白石。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>別在衣物上時，消耗一個<span class="highlight">附贈動作</span>，將身上的盔甲、武器與衣物在視覺上偽裝成任何款式的華麗晚禮服或平民服飾（同時隱藏武器外觀與金屬碰撞聲）。<br>
+        純粹幻術偽裝，不影響原本 AC 與屬性。觸摸者需通過 <span class="highlight">DC 15 智力（調查）</span>才能識破。
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">12. 暗月結界粉筆</h2>
+        <span class="price-tag">110 籌碼 (1,100 gp)</span>
+      </div>
+      <div class="meta">奇物（珍稀，無需同調，共 3 次用量）</div>
+      <div class="desc">散發淡淡銀藍螢光的灰色石筆，寫出來的線條會在空氣中懸浮微光。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>消耗 1 次用量並花費 1 分鐘，在門窗或地板畫出閉合圓圈或符文陣（最大半徑 15 呎）。接下來 <span class="highlight">8 小時內</span>，該區域被<span class="highlight">絕對魔法隔音結界</span>籠罩，並阻擋所有 3 環及以下的預言系法術探測。
+      </div>
+    </div>
+
+    <!-- 13 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">13. 血契羽毛筆</h2>
+        <span class="price-tag">150 籌碼 (1,500 gp)</span>
+      </div>
+      <div class="meta">奇物（珍稀，無需同調）</div>
+      <div class="desc">黑天鵝羽毛製成的沾水筆，黑曜石筆尖無需沾墨即可書寫出暗紅色字跡。</div>
+      <div class="effect">
+        <span class="highlight">【效果】</span>兩名生物自願用此筆在羊皮紙上簽下名字與條款，契約立即生效（每月限生效 1 次）。<br>
+        <span class="warning">【違約懲罰】</span>刻意違背核心條款者會承受 <span class="warning">4d10 心靈傷害</span>，並在 24 小時內陷入「中毒」狀態，同時另一方會立刻感知到背叛。
+      </div>
+    </div>
+
+    <!-- 14 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">14. 荷官的銀絲手套</h2>
+        <span class="price-tag">220 籌碼 (2,200 gp)</span>
+      </div>
+      <div class="meta">奇物（珍稀，需同調）</div>
+      <div class="desc">剪裁極為貼合手型的銀灰色絲綢手套，指尖縫有極細的秘銀絲線。</div>
+      <div class="effect">
+        <span class="highlight">【被動】</span>佩戴時，你的<span class="highlight">敏捷（巧手）檢定獲得 +3 加值</span>。<br>
+        <span class="highlight">【偷天換日（短/長休恢復）】</span>當 30 呎內有生物即將進行攻擊或豁免擲骰時，消耗反應輕彈手指，強制該生物該次擲骰具有<span class="highlight">劣勢</span>，而你在下回合開始前的第一次 d20 檢定獲得<span class="highlight">優勢</span>。
+      </div>
+    </div>
+
+    <!-- 15 -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="item-title">15. 逆轉沙漏：時光借貸</h2>
+        <span class="price-tag">350 籌碼 (3,500 gp)</span>
+      </div>
+      <div class="meta">奇物（珍稀，需同調）</div>
+      <div class="desc">巴掌大小的黑曜石框架沙漏，裡面裝著會發光的銀色星塵。</div>
+      <div class="effect">
+        <span class="highlight">【預支未來（每日 1 次）】</span>在戰鬥中你的回合開始時翻轉沙漏（無需動作），本回合內獲得<span class="highlight">額外一個完整動作</span>以及 <span class="highlight">15 呎移動速度</span>。<br>
+        <span class="warning">【高利貸代價】</span>在你的下一回合開始時，速度變為 0，無法執行任何動作、附贈動作或反應，直到該回合結束。
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    暗月之匣・珍寶櫃目錄（第 9 ～ 15 號）｜絕冬城《月石面具》版權所有
+  </footer>
+</div>
+
+</body>
+</html>
